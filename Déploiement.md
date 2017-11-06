@@ -8,7 +8,10 @@
 <p>Il faut ajouter le dossier <strong>app</strong> (contenant l'application Symfony) dans la liste des dossiers partagés de la VM avec le nom <strong>app</strong></p>
 
 <p>Se connecter en SSH à la docker machine : <code>docker-machine SSH <strong>nom machine</strong></code><br>
-Créer le fichier <code>/var/lib/boot2docker/bootlocal.sh</code> et y coller les lignes suivantes :</p>
-* mkdir /home/docker/app
-* mount -t vboxsf -o uid=1000,gid=50,umask=0000 app /home/docker/app
+Créer le fichier <code>/var/lib/boot2docker/bootlocal.sh</code> et y coller les lignes suivantes :
+</p>
 
+* <code>mkdir /home/docker/app</code>
+* <code>mount -t vboxsf -o uid=1000,gid=50,umask=0000 app /home/docker/app</code>
+
+<p>Sortir ensuite de la docker machine (<code>exit</code>) puis la redémarrer (<code>docker-machine restart <strong>nom machine</strong>)</code></p>
