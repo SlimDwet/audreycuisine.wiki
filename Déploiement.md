@@ -19,3 +19,6 @@ Créer le fichier <code>/var/lib/boot2docker/bootlocal.sh</code> et y coller les
 # Lancer les conteneur
 Pour lever les conteneurs, il faut lancer la commande `docker-compose up -d`.<br>
 Installer les dépendances php avec `composer install` puis attribuer le propriétaire `www-data` aux dossiers de cache et de logs
+
+# Identifiants de connexion BDD
+Saisir les identifiants de connexion à la BDD dans `/app/config/parameters.yml`
