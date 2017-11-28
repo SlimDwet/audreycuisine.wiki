@@ -15,3 +15,7 @@ Créer le fichier <code>/var/lib/boot2docker/bootlocal.sh</code> et y coller les
 * <code>mount -t vboxsf -o uid=1000,gid=50,umask=0000 app /home/docker/app</code>
 
 <p>Sortir ensuite de la docker machine (<code>exit</code>) puis la redémarrer (<code>docker-machine restart <strong>nom machine</strong>)</code></p>
+
+# Lancer les conteneur
+Pour lever les conteneurs, il faut lancer la commande `docker-compose up -d`.<br>
+Installer les dépendances php avec `composer install` puis attribuer le propriétaire `www-data` aux dossiers de cache et de logs
